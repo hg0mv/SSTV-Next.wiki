@@ -1,0 +1,1 @@
+SSTV Next · free software (GPL v3) · 73 de HG0MV · [ko-fi.com/hg0mv](https://ko-fi.com/hg0mv)
