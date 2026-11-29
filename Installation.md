@@ -1,5 +1,21 @@
 # Installation
 
+## Ubuntu 24.04 – install from the PPA (recommended)
+
+    sudo add-apt-repository ppa:hg0mv74/sstv-next
+    sudo apt update
+    sudo apt install sstv-next
+
+The package contains the program with its menu entry, the command line tools
+(`sstv_dec`, `sstv_enc`, `sstv_combine`, `drm_dec`, `drm_enc`) and their man pages.
+Hamlib's `rigctld` is installed with it for CAT control. Updates come with the
+normal system updates.
+
+Start SSTV Next from the application menu, or with `sstv_next` in a terminal.
+Remove it with `sudo apt remove sstv-next`.
+
+PPA page: https://launchpad.net/~hg0mv74/+archive/ubuntu/sstv-next
+
 ## Windows
 
 1. Download `SSTVNext-<version>-win64.zip` from the
