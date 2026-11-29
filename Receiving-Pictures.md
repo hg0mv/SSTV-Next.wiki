@@ -61,3 +61,37 @@ FSK ID decoding works down to about 8 dB SNR and ±100 Hz mistuning.
 The log bar at the bottom: **Call**, RST (S / R, 595 by default), **MHz** (read from the
 radio) → **Log QSO**. It writes an ADIF file (by default `~/digipan_log.adi`, shared with
 DigiPan Next) with MODE=SSTV and the exact SSTV mode in the COMMENT field.
+
+
+## Where to listen – SSTV frequencies
+
+SSTV activity is centred on these calling frequencies; stations often move a few kHz
+up or down when the frequency is busy. On 80 m and 40 m SSTV is sent in **LSB**, on
+the other HF bands in **USB**. With a data mode on the radio (for example D-L / D-U on
+the FT-891) choose the matching sideband.
+
+| Band | Frequency (MHz) | Sideband | Notes |
+|------|-----------------|----------|-------|
+| 80 m | **3.730** | LSB | Europe, main analog frequency |
+| 80 m | 3.735 | LSB | Europe |
+| 80 m | 3.845 | LSB | North America |
+| 40 m | **7.165** | LSB | Europe |
+| 40 m | 7.171 | LSB | North America |
+| 20 m | **14.230** | USB | the busiest SSTV frequency, worldwide |
+| 20 m | 14.233 | USB | digital SSTV (HamDRM / EasyPal) and analog overflow |
+| 17 m | 18.160 | USB | |
+| 15 m | 21.340 | USB | |
+| 12 m | 24.975 | USB | |
+| 10 m | 28.680 | USB | |
+| 6 m  | 50.680 | FM | mainly North America |
+| 2 m  | 144.500 | FM | IARU Region 1 (Europe) SSTV calling frequency |
+| 2 m  | 145.800 | FM | **ISS** (ARISS SSTV events), Doppler ±3 kHz |
+
+The **Scan** button steps through the HF frequencies of this list
+(3.730 3.735 7.165 7.171 14.230 14.233 18.160 21.340 24.975 28.680 MHz)
+and stops where it hears an SSTV signal.
+
+**FT-891 tip:** in DATA mode the radio shows the frequency shifted by the PSK tone
+(1000 Hz) by default, so stations appear 1 kHz higher than in SSB. Set menu
+08-01 DATA MODE to OTHERS and 08-03 OTHER DISP / 08-04 OTHER SHIFT to 0 Hz, and
+the display reads the true frequency.
